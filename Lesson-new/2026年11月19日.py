@@ -10,7 +10,8 @@
 
 if __name__ == '__main__':
     print(
-        "Copyright ComicPython Workstation 2010-2026 All Rights Reserved \n------------------------------------------------------------------------------- \n")
+        "Copyright ComicPython Workstation 2010-2026 All Rights Reserved "
+        "\n------------------------------------------------------------------------------- \n")
     length = int(input("输入身高: "))
     float_length = float(input("输入带小数的身高: "))
 
