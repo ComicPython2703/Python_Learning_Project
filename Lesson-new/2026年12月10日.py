@@ -8,7 +8,7 @@ import random
 
 if __name__ == '__main__':
     print(
-        "Copyright ComicPython Workstation 2010-2026 All Rights Reserved "
+        "Copyright ComicPython Workstation 2010-2027 All Rights Reserved "
         "\n------------------------------------------------------------------------------- \n")
 
     num = random.randint(1, 10)

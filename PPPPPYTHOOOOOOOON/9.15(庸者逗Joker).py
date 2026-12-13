@@ -17,8 +17,6 @@ if __name__ == '__main__':
     print()
 # =========={准备工作}==================
 import random
-import subprocess
-
 
 if __name__ == '__main__':
     
@@ -27,7 +25,7 @@ if __name__ == '__main__':
 a = random.randint(1, 10)
 b = random.randint(1, 4)
 c = 0 # 诅咒次数
-
+critical_hit = random.randint(1,100)
 
 # ============{分隔符}==================
 # ###############{创建函数或类}###################
@@ -45,7 +43,7 @@ class Hero:
         self.defend = 2426
 
     def attack(self, ender_dragon):
-        if self.critical_hit >= 50:
+        if critical_hit >= 50:
             shanghai = (self.atk - ender_dragon.dfs)*30
             ender_dragon.health = ender_dragon.health - shanghai
         else:
@@ -58,15 +56,14 @@ class Hero:
     def curse(self, ender_dragon):
         global c
         r = random.randint(0, 1)
-        if r == 0 and c == 0:
+        if True:
             shanghai = self.atk * 2
             ender_dragon.health -= shanghai
             self.mp -= self.use_mp
-            
+            print("为避免耗时过长,现已简化诅咒技能")
             print('诅咒成功!,造成了%d伤害,诅咒已结束,退出代码：0' % shanghai)
             c += 1
         else:
-            
             print('[ERROR]非零退出诅咒！退出代码：1')
 
     def treatment(self):  # 治疗
@@ -178,6 +175,7 @@ if __name__ == '__main__':
         elif key == "5":
             hero.escape()
             break
+            exit(-114514191)
         elif key == "6":
             hero.master_ball(ender_dragon)
         else:
@@ -195,7 +193,7 @@ if __name__ == '__main__':
             print('  File "E:\Python\PPPPPYTHOOOOOOOON\9.15(庸者逗Joker).py", line 136, in <module>')
             print("Youdied")
             print("进程已结束，退出代码为 -5483957738 (0xC000035A: interrupted by Health==0)")
-            exit()
+            exit(-5483957738)
         if ender_dragon.health <= 0:
             print("[INFO]Mission Complete")
             print('========={THE+END}===========')
